@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Bob Verma",
+      "email": "bob@devconnect.io",
+      "phoneNumber": "+919876543211",
+      "bio": "Fullstack React and TypeScript developer",
+      "city": "Pune",
+      "yearsOfExperience": 2.0,
+      "gitHubUrl": "https://github.com/bobverma",
+      "linkedInUrl": "https://linkedin.com/in/bobverma",
+      "skills": ["TypeScript", "React", "PostgreSQL"]
+    }
+order: 2000

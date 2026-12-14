@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Alice Sharma",
+      "email": "alice@devconnect.io",
+      "phoneNumber": "+919876543210",
+      "bio": "Backend Java and Spring Boot engineer",
+      "city": "Bengaluru",
+      "yearsOfExperience": 4.5,
+      "gitHubUrl": "https://github.com/alicesharma",
+      "linkedInUrl": "https://linkedin.com/in/alicesharma",
+      "skills": ["Java", "Spring Boot", "PostgreSQL"]
+    }
+order: 1000

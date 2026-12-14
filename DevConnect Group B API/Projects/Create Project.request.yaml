@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/projects"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "DevConnect Platform",
+      "description": "Developer collaboration and project matching backend",
+      "status": "OPEN",
+      "ownerId": 1,
+      "members": [
+        { "developerId": 2, "memberRole": "CONTRIBUTOR" }
+      ]
+    }
+order: 1000

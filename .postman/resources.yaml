@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 57fe44a6-adac-437e-83d2-59dce83738c5
+
+localResources:
+  collections:
+    - ../DevConnect Group B API
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../DevConnect Group B API: b7c4a12d-88ef-4b10-9a4e-devconnectgroupb

@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Alice Clone",
+      "email": "alice@devconnect.io",
+      "phoneNumber": "+919999999999",
+      "bio": "Duplicate email test"
+    }
+order: 3000

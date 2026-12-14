@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/projects/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "DevConnect Platform v2",
+      "description": "Updated full project description",
+      "status": "IN_PROGRESS",
+      "ownerId": 1,
+      "members": [
+        { "developerId": 2, "memberRole": "ADMIN" }
+      ]
+    }
+order: 7000

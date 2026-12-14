@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers/search?skill=java"
+method: GET
+order: 7000

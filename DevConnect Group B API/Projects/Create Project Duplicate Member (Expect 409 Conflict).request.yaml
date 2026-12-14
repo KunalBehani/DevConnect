@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/projects"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Duplicate Member Test",
+      "description": "Should reject duplicate developerId in members",
+      "ownerId": 1,
+      "members": [
+        { "developerId": 2, "memberRole": "CONTRIBUTOR" },
+        { "developerId": 2, "memberRole": "MENTOR" }
+      ]
+    }
+order: 2000

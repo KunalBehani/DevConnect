@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Alice Sharma-Updated",
+      "email": "alice@devconnect.io",
+      "phoneNumber": "+919876543210",
+      "bio": "Senior Backend Architect",
+      "city": "Hyderabad",
+      "yearsOfExperience": 5.0,
+      "gitHubUrl": "https://github.com/alicesharma",
+      "linkedInUrl": "https://linkedin.com/in/alicesharma",
+      "skills": ["Java", "Spring Boot", "Kubernetes"]
+    }
+order: 9000

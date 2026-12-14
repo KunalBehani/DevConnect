@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/developers/search?skill=Haskell"
+method: GET
+order: 8000

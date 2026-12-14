@@ -1,0 +1,4 @@
+$kind: collection
+description: Postman collection for DevConnect Lab 01 (Group B) covering Developer and Project endpoints, including happy paths, skill searches, projects by developer, 404 unknown IDs, and 409 conflict checks.
+variables:
+  baseUrl: http://localhost:8080

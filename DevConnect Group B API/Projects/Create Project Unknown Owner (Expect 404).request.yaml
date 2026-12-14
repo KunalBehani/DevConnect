@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/projects"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Missing Owner Test",
+      "description": "Unknown owner should return 404",
+      "ownerId": 9999
+    }
+order: 3000
