@@ -1,3 +1,4 @@
+# DevConnect
 # DevConnect API — Group B (Lab 01)
 
 Spring Boot REST API for the **Developer** and **Project** modules with layered architecture (`Controller -> Service -> Mapper -> Repository -> JPA/PostgreSQL`) and DTO contracts at all API boundaries.
